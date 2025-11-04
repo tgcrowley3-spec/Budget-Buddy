@@ -1,0 +1,1 @@
+# Budget Buddy — Starter Repo\n\nUpload this folder to GitHub and enable GitHub Pages.\n\nReplace REPLACE_WITH_YOUR_HOSTED_URL in manifest.json and qr-meta.json with your final hosted link.

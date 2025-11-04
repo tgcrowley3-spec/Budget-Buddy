@@ -1,0 +1,10 @@
+{
+  "name": "Budget Buddy",
+  "version": "1.0.0",
+  "description": "Budget Buddy — simple local-first budget tracker",
+  "url": "REPLACE_WITH_YOUR_HOSTED_URL/index.html",
+  "icon": "REPLACE_WITH_YOUR_HOSTED_URL/icon.svg",
+  "platform": "r1",
+  "screen": {"width":240,"height":282},
+  "permissions": []
+}

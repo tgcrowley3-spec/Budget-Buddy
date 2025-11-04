@@ -1,0 +1,7 @@
+{
+  "appUrl": "REPLACE_WITH_YOUR_HOSTED_URL/index.html",
+  "name": "Budget Buddy",
+  "description": "Budget Buddy — local-first budget tracker for Rabbit R1",
+  "icon": "REPLACE_WITH_YOUR_HOSTED_URL/icon.svg",
+  "version": "1.0.0"
+}
